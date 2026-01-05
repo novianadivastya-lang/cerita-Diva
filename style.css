@@ -1,0 +1,131 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f2f7ff;
+    color: #1f2937;
+    line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+.header {
+    background-color:#b1406f; 
+    color: #ffffff;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.header-right h1 {
+    font-size: 28px;
+    margin-bottom: 6px;
+}
+
+.header-right h2 {
+    font-size: 18px;
+    font-weight: 400;
+    opacity: 0.95;
+}
+
+/* ===== CONTAINER ===== */
+.story-container {
+    display: flex;
+    max-width: 1000px;
+    margin: 40px auto;
+    background-color: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+/* ===== SIDEBAR ===== */
+.story-sidebar {
+    background-color: #fff0f5; /* Putih kebiruan (ghost white) */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    flex-shrink: 0;
+    width: 250px;
+}
+
+.story-photo {
+    width: 160px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 4px solid #ffffff;
+    margin-bottom: 15px;
+}
+
+.story-sidebar h2 {
+    color: #b1406f; 
+    border-bottom: 2px solid #E0FFFF;
+}
+
+.story-info {
+    text-align: left;
+    font-size: 14px;
+}
+
+.story-info p {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    color: #374151;
+}
+
+.story-info i {
+    color: #b1406f;
+    font-size: 18px;
+}
+
+/* ===== CONTENT ===== */
+.story-content {
+    flex: 1;
+    padding: 30px 35px;;
+}
+
+.story-content section h2 {
+    font-size: 22px;
+    color: #b1406f;
+    margin-bottom: 12px;
+    border-bottom: 2px solid #dbeafe;
+    padding-bottom: 6px;
+}
+
+.story-content section p {
+    font-size: 15px;
+    text-align: justify;
+    color: #1f2937;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    background-color: #b1406f;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px 10px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .story-container {
+        flex-direction: column;
+    }
+
+    .story-sidebar {
+        width: 100%;
+    }
+
+    .story-content {
+        padding: 25px;
+    }
+}
